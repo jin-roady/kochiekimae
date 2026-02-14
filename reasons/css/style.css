@@ -1,0 +1,264 @@
+/******************************************************************
+Site Name:
+Author:
+
+Stylesheet: Variables
+
+Here is where we declare all our variables like colors, fonts,
+base values, and defaults. We want to make sure this file ONLY
+contains variables that way our files don't get all messy.
+No one likes a mess.
+
+******************************************************************/
+/*********************
+COLORS
+Need help w/ choosing your colors? Try this site out:
+http://0to255.com/
+*********************/
+/*
+Here's a great tutorial on how to
+use color variables properly:
+http://sachagreif.com/sass-color-variables/
+*/
+/******************************************************************
+Site Name:
+Author:
+
+Stylesheet: Mixins Stylesheet
+
+This is where you can take advantage of Sass' great features: Mixins.
+I won't go in-depth on how they work exactly,
+there are a few articles below that will help do that. What I will
+tell you is that this will help speed up simple changes like
+changing a color or adding CSS3 techniques gradients.
+
+A WORD OF WARNING: It's very easy to overdo it here. Be careful and
+remember less is more.
+
+Helpful:
+http://sachagreif.com/useful-sass-mixins/
+http://thesassway.com/intermediate/leveraging-sass-mixins-for-cleaner-code
+http://web-design-weekly.com/blog/2013/05/12/handy-sass-mixins/
+
+******************************************************************/
+/*********************
+TRANSITION
+*********************/
+/*
+I totally rewrote this to be cleaner and easier to use.
+You'll need to be using Sass 3.2+ for these to work.
+Thanks to @anthonyshort for the inspiration on these.
+USAGE: @include transition(all 0.2s ease-in-out);
+*/
+/*********************
+CSS3 GRADIENTS
+Be careful with these since they can
+really slow down your CSS. Don't overdo it.
+*********************/
+/* @include css-gradient(#dfdfdf,#f8f8f8); */
+/*********************
+BOX SIZING
+*********************/
+/* @include box-sizing(border-box); */
+/* NOTE: value of "padding-box" is only supported in Gecko. So
+probably best not to use it. I mean, were you going to anyway? */
+#section01 .photo {
+  flex: none;
+}
+
+#section01 .photo div {
+  margin: 0 auto;
+  width: 181px;
+}
+
+@media (min-width: 481px) {
+  #section01 .photo {
+    width: 181px;
+    margin-left: 45px;
+  }
+}
+
+#section02 h4 {
+  color: #e83a3a;
+  font-size: 1.45em;
+  position: relative;
+  padding-left: 60px;
+  background: linear-gradient(transparent 50%, #fde6dc 50%);
+}
+
+#section02 h4::before {
+  position: absolute;
+  top: -15px;
+  left: 0;
+}
+
+#section02 #point1 h4::before {
+  content: url(../images/riyuu_icon_01.png);
+}
+
+#section02 #point2 h4::before {
+  content: url(../images/riyuu_icon_02.png);
+}
+
+#section02 #point3 h4::before {
+  content: url(../images/riyuu_icon_03.png);
+}
+
+#section02 #point4 h4::before {
+  content: url(../images/riyuu_icon_04.png);
+}
+
+#section02 #point5 h4::before {
+  content: url(../images/riyuu_icon_05.png);
+}
+
+#section02 #point6 h4::before {
+  content: url(../images/riyuu_icon_06.png);
+}
+
+#section02 #point7 h4::before {
+  content: url(../images/riyuu_icon_07.png);
+}
+
+#section02 .point {
+  font-size: 0.9em;
+  margin-bottom: 36px;
+}
+
+#section02 .point div:first-child {
+  margin-bottom: 24px;
+}
+
+#section02 .point .photo {
+  flex: none;
+  text-align: center;
+}
+
+@media (min-width: 481px) {
+  #section02 .point .photo {
+    text-align: left;
+    width: 220px;
+    margin-right: 20px;
+  }
+}
+
+#section03 .staff {
+  border-radius: 5px;
+  border-style: solid;
+  border-width: 2px;
+  border-color: #f79619;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  padding: 12px;
+  margin-bottom: 18px;
+}
+
+#section03 .staff > div {
+  flex-direction: column;
+}
+
+@media (min-width: 1000px) {
+  #section03 .staff > div {
+    flex-direction: row;
+  }
+}
+
+#section03 .staff dl {
+  width: 100%;
+  height: 30px;
+  line-height: 30px;
+  border-bottom: 2px solid #f79619;
+  margin: 16px 0;
+}
+
+#section03 .staff dt {
+  width: 150px;
+  float: left;
+  text-align: left;
+  color: #fff;
+  font-weight: bold;
+  background-color: #f79619;
+  padding-left: 0.5em;
+}
+
+#section03 .staff dd {
+  position: relative;
+  margin-left: 150px;
+  color: #f79619;
+  font-weight: bold;
+  text-align: center;
+  padding-left: 30px;
+}
+
+#section03 .staff dd::before {
+  content: "";
+  position: absolute;
+  left: 0px;
+  margin: auto;
+  border-style: solid;
+  border-color: transparent transparent #f79619 transparent;
+  border-width: 0 30px 30px 0;
+}
+
+#section03 .staff .staff-title {
+  margin: 0;
+  font-weight: bold;
+}
+
+#section03 .staff .staff-comment {
+  font-size: 0.9em;
+}
+
+#section03 .staff .photo {
+  flex: none;
+  text-align: center;
+}
+
+@media (min-width: 1000px) {
+  #section03 .staff .photo {
+    width: 209px;
+    text-align: left;
+    margin-left: 16px;
+  }
+}
+
+#section04 .flex {
+  flex-direction: column-reverse;
+}
+
+@media (min-width: 481px) {
+  #section04 .flex {
+    flex-direction: row;
+  }
+}
+
+#section04 .safety {
+  border-bottom: 2px dotted #ababab;
+  padding: 24px 0;
+}
+
+#section04 .safety .safety-title {
+  font-size: 1.3em;
+  font-weight: bold;
+  color: #209437;
+  border-bottom: 2px solid #209437;
+  margin-bottom: 5px;
+}
+
+#section04 .safety .safety-content {
+  font-size: 0.9em;
+}
+
+#section04 .safety .photo {
+  min-width: 220px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+@media (min-width: 481px) {
+  #section04 .safety .photo {
+    margin-right: 20px;
+    flex-basis: 220px;
+  }
+}

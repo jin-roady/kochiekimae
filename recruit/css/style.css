@@ -1,0 +1,525 @@
+/******************************************************************
+Site Name:
+Author:
+
+Stylesheet: Variables
+
+Here is where we declare all our variables like colors, fonts,
+base values, and defaults. We want to make sure this file ONLY
+contains variables that way our files don't get all messy.
+No one likes a mess.
+
+******************************************************************/
+/*********************
+COLORS
+Need help w/ choosing your colors? Try this site out:
+http://0to255.com/
+*********************/
+/*
+Here's a great tutorial on how to
+use color variables properly:
+http://sachagreif.com/sass-color-variables/
+*/
+/******************************************************************
+Site Name:
+Author:
+
+Stylesheet: Mixins Stylesheet
+
+This is where you can take advantage of Sass' great features: Mixins.
+I won't go in-depth on how they work exactly,
+there are a few articles below that will help do that. What I will
+tell you is that this will help speed up simple changes like
+changing a color or adding CSS3 techniques gradients.
+
+A WORD OF WARNING: It's very easy to overdo it here. Be careful and
+remember less is more.
+
+Helpful:
+http://sachagreif.com/useful-sass-mixins/
+http://thesassway.com/intermediate/leveraging-sass-mixins-for-cleaner-code
+http://web-design-weekly.com/blog/2013/05/12/handy-sass-mixins/
+
+******************************************************************/
+/*********************
+TRANSITION
+*********************/
+/*
+I totally rewrote this to be cleaner and easier to use.
+You'll need to be using Sass 3.2+ for these to work.
+Thanks to @anthonyshort for the inspiration on these.
+USAGE: @include transition(all 0.2s ease-in-out);
+*/
+/*********************
+CSS3 GRADIENTS
+Be careful with these since they can
+really slow down your CSS. Don't overdo it.
+*********************/
+/* @include css-gradient(#dfdfdf,#f8f8f8); */
+/*********************
+BOX SIZING
+*********************/
+/* @include box-sizing(border-box); */
+/* NOTE: value of "padding-box" is only supported in Gecko. So
+probably best not to use it. I mean, were you going to anyway? */
+.slick-box-fade {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto 30px auto;
+}
+
+#section01 > div {
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: row;
+  flex-direction: row;
+  -ms-flex-pack: distribute;
+  justify-content: space-around;
+}
+
+@media (min-width: 768px) {
+  #section01 > div {
+    -ms-flex-pack: distribute;
+    justify-content: space-around;
+  }
+}
+
+#section01 > div div {
+  -webkit-box-flex: 0;
+  -ms-flex: 0 1 auto;
+  flex: 0 1 auto;
+  margin-bottom: 16px;
+  max-width: 49%;
+  -ms-flex-preferred-size: 49%;
+  flex-basis: 49%;
+}
+
+@media (min-width: 481px) {
+  #section01 > div div {
+    max-width: 100%;
+    -ms-flex-preferred-size: auto;
+    flex-basis: auto;
+  }
+}
+
+#section02 div {
+  margin-bottom: 20px;
+}
+
+@media (min-width: 481px) {
+  #section02 div {
+    margin-bottom: 40px;
+  }
+}
+
+#section02 div h4 {
+  position: relative;
+  background-color: #e83a3a;
+  color: #fff;
+  border-radius: 5px;
+  font-size: 1.3em;
+  padding: 0 1em;
+}
+
+@media (min-width: 481px) {
+  #section02 div h4 {
+    line-height: 2em;
+  }
+}
+
+#section02 div p {
+  margin: 14px 0 0 0;
+}
+
+@media (min-width: 481px) {
+  #section02 div:nth-of-type(odd) h4::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    margin-top: -8px;
+    border: 8px solid transparent;
+    border-left: 15px solid #e83a3a;
+  }
+  #section02 div:nth-of-type(odd) .content {
+    padding-right: 2em;
+  }
+}
+
+#section02 div:nth-of-type(even) {
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: reverse;
+  -ms-flex-direction: column-reverse;
+  flex-direction: column-reverse;
+}
+
+@media (min-width: 481px) {
+  #section02 div:nth-of-type(even) {
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+  }
+  #section02 div:nth-of-type(even) h4::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 100%;
+    margin-top: -8px;
+    border: 8px solid transparent;
+    border-right: 15px solid #e83a3a;
+  }
+  #section02 div:nth-of-type(even) .content {
+    padding-left: 2em;
+  }
+}
+
+#section02 .photo {
+  -webkit-box-flex: 0;
+  -ms-flex: none;
+  flex: none;
+  text-align: center;
+}
+
+@media (min-width: 481px) {
+  #section02 .photo {
+    width: 180px;
+  }
+}
+
+#section03 .photo {
+  -webkit-box-flex: 0;
+  -ms-flex: none;
+  flex: none;
+  text-align: center;
+}
+
+@media (min-width: 481px) {
+  #section03 .photo {
+    width: 194px;
+    margin-right: 1em;
+  }
+}
+
+#section03 .content {
+  margin-top: 4px;
+}
+
+#section03 .content h4 {
+  color: #e83a3a;
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+@media (min-width: 481px) {
+  #section03 .content h4 {
+    line-height: 2em;
+  }
+}
+
+#section04 .staff {
+  border-radius: 5px;
+  border-style: solid;
+  border-width: 3px;
+  border-color: #f79619;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  padding: 16px;
+  margin-bottom: 18px;
+}
+
+@media (min-width: 481px) {
+  #section04 .staff {
+    max-width: 336px;
+    -ms-flex-preferred-size: 336px;
+    flex-basis: 336px;
+  }
+}
+
+#section04 .staff .photo {
+  text-align: center;
+}
+
+#section04 .staff dl {
+  width: 100%;
+  height: 30px;
+  line-height: 30px;
+  border-bottom: 2px solid #f79619;
+  margin: 16px 0;
+}
+
+#section04 .staff dt {
+  width: 160px;
+  float: left;
+  text-align: left;
+  color: #fff;
+  font-weight: bold;
+  background-color: #f79619;
+  padding-left: 0.3em;
+}
+
+#section04 .staff dd {
+  position: relative;
+  margin-left: 160px;
+  color: #f79619;
+  font-weight: bold;
+  text-align: center;
+  padding-left: 30px;
+}
+
+#section04 .staff dd::before {
+  content: "";
+  position: absolute;
+  left: 0px;
+  margin: auto;
+  border-style: solid;
+  border-color: transparent transparent #f79619 transparent;
+  border-width: 0 30px 30px 0;
+}
+
+#section04 .staff p {
+  font-size: 0.9em;
+}
+
+#section04 .staff p span {
+  font-weight: bold;
+  font-size: 1em;
+}
+
+#section05 > div {
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: row;
+  flex-direction: row;
+}
+
+#section05 .item {
+  margin-bottom: 34px;
+  max-width: 49%;
+  flex-basis: 49%;
+  font-size: 0.9em;
+}
+
+@media (min-width: 481px) {
+  #section05 .item {
+    max-width: 220px;
+    flex-basis: 220px;
+  }
+}
+
+#section06 {
+  font-size: 0.9em;
+}
+
+#section06 h4 {
+  color: #209437;
+  font-size: 1.5em;
+  font-weight: 900;
+}
+
+#section06 > div {
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: row;
+  flex-direction: row;
+}
+
+#section06 > div .step {
+  -webkit-box-flex: 0;
+  -ms-flex: none;
+  flex: none;
+  width: 25%;
+  margin-right: 18px;
+}
+
+@media (min-width: 481px) {
+  #section06 > div .step {
+    width: 120px;
+  }
+}
+
+#section07 .youko {
+  font-size: 0.8em;
+  padding-bottom: 16px;
+}
+
+@media (min-width: 481px) {
+  #section07 .youko {
+    padding-right: 16px;
+  }
+}
+
+#section07 .youko .table {
+  line-height: 1.85em;
+}
+
+#section07 .youko .table .table-row {
+  display: -webkit-flexbox;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  border-width: 1px 1px 0px 1px;
+  border-color: #000;
+  border-style: solid;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+}
+
+@media (min-width: 481px) {
+  #section07 .youko .table .table-row {
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+  }
+}
+
+#section07 .youko .table .table-row:nth-last-of-type(1) {
+  border-width: 1px;
+}
+
+#section07 .youko .table .table-row .table-cell {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-flex: 1;
+  -ms-flex-positive: 1;
+  flex-grow: 1;
+  padding: 0.5em 0 0.5em 0.5em;
+  background-color: #fff;
+}
+
+#section07 .youko .table .table-row .table-cell:nth-of-type(1) {
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  background-color: #f5f5f5;
+  font-weight: bold;
+  border-bottom: 1px solid #000;
+}
+
+@media (min-width: 481px) {
+  #section07 .youko .table .table-row .table-cell:nth-of-type(1) {
+    width: 8em;
+    min-width: 8em;
+    max-width: 8em;
+    -ms-flex-preferred-size: 8em;
+    flex-basis: 8em;
+    border-right: 1px solid #000;
+    border-bottom: none;
+  }
+}
+
+@media (min-width: 481px) {
+  #section07 .check {
+    width: 197px;
+    max-width: 197px;
+    -ms-flex-preferred-size: 197px;
+    flex-basis: 197px;
+  }
+}
+
+#section07 .check h4 {
+  font-size: 1em;
+  color: #209437;
+  font-weight: bold;
+}
+
+#section07 .check p {
+  font-size: 0.8em;
+}
+
+#section08 p {
+  font-weight: bold;
+  font-size: 0.9em;
+  text-align: center;
+  margin-top: 20px;
+  line-height: 2em;
+}
+
+#section08 p span {
+  display: block;
+}
+
+#section08 p br {
+  display: none;
+}
+
+@media (min-width: 481px) {
+  #section08 p {
+    line-height: 2.5em;
+  }
+  #section08 p br {
+    display: inline;
+  }
+  #section08 p span {
+    display: inline;
+  }
+}
+
+#section08 p .red {
+  font-size: 1.5em;
+  color: #e83a3a;
+}
+
+.wpcf7-form dl {
+  border-bottom: 2px dotted #a4a4a4;
+  padding-bottom: 34px;
+}
+
+.wpcf7-form dt {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+@media (min-width: 481px) {
+  .wpcf7-form dt {
+    float: left;
+    width: 13em;
+    clear: both;
+  }
+}
+
+.wpcf7-form dd {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  font-size: 1em;
+}
+
+@media (min-width: 481px) {
+  .wpcf7-form dd {
+    padding-left: 13em;
+  }
+  .wpcf7-form dd br {
+    display: none;
+  }
+}
+
+.wpcf7-form .req {
+  color: #e83a3a;
+}
+
+.wpcf7-form .age {
+  width: 80px;
+  display: inline-block;
+  margin-right: 1em;
+}
+
+.wpcf7-form .submit-wrap {
+  text-align: center;
+}
+
+.wpcf7-form .submit-wrap .submit-msg {
+  display: inline-block;
+  text-align: left;
+}
+
+.wpcf7-form .submit-wrap .submit-msg .wpcf7-submit {
+  width: 100%;
+  background-color: #f24d48;
+  color: #fff;
+  line-height: 3em;
+}

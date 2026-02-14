@@ -1,0 +1,151 @@
+/******************************************************************
+Site Name:
+Author:
+
+Stylesheet: Variables
+
+Here is where we declare all our variables like colors, fonts,
+base values, and defaults. We want to make sure this file ONLY
+contains variables that way our files don't get all messy.
+No one likes a mess.
+
+******************************************************************/
+/*********************
+COLORS
+Need help w/ choosing your colors? Try this site out:
+http://0to255.com/
+*********************/
+/*
+Here's a great tutorial on how to
+use color variables properly:
+http://sachagreif.com/sass-color-variables/
+*/
+/******************************************************************
+Site Name:
+Author:
+
+Stylesheet: Mixins Stylesheet
+
+This is where you can take advantage of Sass' great features: Mixins.
+I won't go in-depth on how they work exactly,
+there are a few articles below that will help do that. What I will
+tell you is that this will help speed up simple changes like
+changing a color or adding CSS3 techniques gradients.
+
+A WORD OF WARNING: It's very easy to overdo it here. Be careful and
+remember less is more.
+
+Helpful:
+http://sachagreif.com/useful-sass-mixins/
+http://thesassway.com/intermediate/leveraging-sass-mixins-for-cleaner-code
+http://web-design-weekly.com/blog/2013/05/12/handy-sass-mixins/
+
+******************************************************************/
+/*********************
+TRANSITION
+*********************/
+/*
+I totally rewrote this to be cleaner and easier to use.
+You'll need to be using Sass 3.2+ for these to work.
+Thanks to @anthonyshort for the inspiration on these.
+USAGE: @include transition(all 0.2s ease-in-out);
+*/
+/*********************
+CSS3 GRADIENTS
+Be careful with these since they can
+really slow down your CSS. Don't overdo it.
+*********************/
+/* @include css-gradient(#dfdfdf,#f8f8f8); */
+/*********************
+BOX SIZING
+*********************/
+/* @include box-sizing(border-box); */
+/* NOTE: value of "padding-box" is only supported in Gecko. So
+probably best not to use it. I mean, were you going to anyway? */
+#section01 .topcontent {
+  margin-bottom: 80px;
+}
+
+#section01 .staff {
+  margin-bottom: 40px;
+}
+
+#section01 .staff .item:nth-of-type(1) {
+  flex: none;
+  border-radius: 3px;
+  padding: 5px;
+  text-align: center;
+  height: 16em;
+}
+
+#section01 .staff .item:nth-of-type(1) p {
+  display: inline-block;
+  text-align: left;
+  color: #fff;
+  margin: 0;
+}
+
+#section01 .staff .item:nth-of-type(1) p span:nth-of-type(1) {
+  font-size: 0.9em;
+}
+
+#section01 .staff .item:nth-of-type(1) p span:nth-of-type(2) {
+  font-size: 1.2em;
+}
+
+@media (min-width: 481px) {
+  #section01 .staff .item:nth-of-type(1) {
+    width: 230px;
+    margin-right: 20px;
+    padding: 2px;
+  }
+}
+
+#section01 .staff .item:nth-of-type(2) {
+  padding-top: 20px;
+}
+
+#section01 .staff .item:nth-of-type(2) dl {
+  width: 100%;
+  margin: 0 0 16px 0;
+}
+
+#section01 .staff .item:nth-of-type(2) dt {
+  width: 8em;
+  clear: both;
+  float: left;
+  text-align: center;
+  color: #fff;
+}
+
+#section01 .staff .item:nth-of-type(2) dd {
+  position: relative;
+  margin-left: 9.5em;
+  border-bottom: 2px dotted #ababab;
+}
+
+#section01 .staff .item:nth-of-type(2) p span:nth-of-type(1) {
+  font-weight: bold;
+}
+
+@media (min-width: 481px) {
+  #section01 .staff .item:nth-of-type(2) {
+    padding-top: 0;
+  }
+}
+
+#section01 .orange .item:nth-of-type(1) {
+  background-color: #f79619;
+}
+
+#section01 .orange .item:nth-of-type(2) dt {
+  background-color: #f79619;
+}
+
+#section01 .red .item:nth-of-type(1) {
+  background-color: #e83a3a;
+}
+
+#section01 .red .item:nth-of-type(2) dt {
+  background-color: #e83a3a;
+}

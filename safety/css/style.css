@@ -1,0 +1,174 @@
+/******************************************************************
+Site Name:
+Author:
+
+Stylesheet: Variables
+
+Here is where we declare all our variables like colors, fonts,
+base values, and defaults. We want to make sure this file ONLY
+contains variables that way our files don't get all messy.
+No one likes a mess.
+
+******************************************************************/
+/*********************
+COLORS
+Need help w/ choosing your colors? Try this site out:
+http://0to255.com/
+*********************/
+/*
+Here's a great tutorial on how to
+use color variables properly:
+http://sachagreif.com/sass-color-variables/
+*/
+/******************************************************************
+Site Name:
+Author:
+
+Stylesheet: Mixins Stylesheet
+
+This is where you can take advantage of Sass' great features: Mixins.
+I won't go in-depth on how they work exactly,
+there are a few articles below that will help do that. What I will
+tell you is that this will help speed up simple changes like
+changing a color or adding CSS3 techniques gradients.
+
+A WORD OF WARNING: It's very easy to overdo it here. Be careful and
+remember less is more.
+
+Helpful:
+http://sachagreif.com/useful-sass-mixins/
+http://thesassway.com/intermediate/leveraging-sass-mixins-for-cleaner-code
+http://web-design-weekly.com/blog/2013/05/12/handy-sass-mixins/
+
+******************************************************************/
+/*********************
+TRANSITION
+*********************/
+/*
+I totally rewrote this to be cleaner and easier to use.
+You'll need to be using Sass 3.2+ for these to work.
+Thanks to @anthonyshort for the inspiration on these.
+USAGE: @include transition(all 0.2s ease-in-out);
+*/
+/*********************
+CSS3 GRADIENTS
+Be careful with these since they can
+really slow down your CSS. Don't overdo it.
+*********************/
+/* @include css-gradient(#dfdfdf,#f8f8f8); */
+/*********************
+BOX SIZING
+*********************/
+/* @include box-sizing(border-box); */
+/* NOTE: value of "padding-box" is only supported in Gecko. So
+probably best not to use it. I mean, were you going to anyway? */
+#section01 .safety-item {
+  position: relative;
+  margin-top: 95px;
+}
+
+#section01 .safety-item h4 {
+  color: #209437;
+  font-size: 1.2em;
+  position: absolute;
+  top: -55px;
+  padding-left: 80px;
+}
+
+@media (min-width: 1000px) {
+  #section01 .safety-item h4 {
+    line-height: 80px;
+  }
+}
+
+#section01 .safety-item h4::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+#section01 .safety-item p {
+  margin-top: 16px;
+}
+
+#section01 .safety-item .safety-content > div {
+  flex-direction: row;
+}
+
+#section01 .safety-item .safety-content > div div {
+  flex: 0 1 auto;
+}
+
+#section01 .item1 h4::before {
+  content: url(../images/icon1.png);
+}
+
+#section01 .item2 h4::before {
+  content: url(../images/icon2.png);
+}
+
+#section01 .item3 h4::before {
+  content: url(../images/icon3.png);
+}
+
+#section01 .item4 h4::before {
+  content: url(../images/icon4.png);
+}
+
+#section01 .item5 h4::before {
+  content: url(../images/icon5.png);
+}
+
+#section01 .item6 h4::before {
+  content: url(../images/icon6.png);
+}
+
+#section01 .item7 h4::before {
+  content: url(../images/icon7.png);
+}
+
+/* transport-terms-custom クラスのみに適用 */
+.transport-terms-custom {
+  padding-left: 0; /* 左側の余白を削除 */
+}
+
+.transport-terms-title {
+  font-size: 1.8em; /* タイトルの文字サイズを大きく */
+  font-weight: bold; /* 太字で視認性を向上 */
+  color: #209437; /* テキストカラーを濃いグレーに */
+  margin-bottom: 15px; /* 下部余白を追加 */
+}
+
+.transport-terms-custom h3.transport-terms-title {
+  /* h3 専用の追加スタイル */
+  font-size: 1.6em; /* h3のサイズ調整 */
+  color: #209437; /* 若干濃いグレーに変更 */
+  margin-top: 20px; /* 上部余白追加 */
+  margin-bottom: 20px; /* 下部余白追加 */
+}
+
+.terms-description {
+  font-size: 1em; /* 説明文の文字サイズ */
+  margin-bottom: 15px; /* 下部余白 */
+  color: #555; /* テキストカラー */
+}
+
+.terms-list {
+  list-style-type: none; /* リストマーカーを削除 */
+  padding: 0; /* リストの内側余白を削除 */
+}
+
+.terms-list li {
+  margin-bottom: 10px; /* リストアイテム間の余白 */
+}
+
+.terms-list li a {
+  text-decoration: none; /* 下線を削除 */
+  color: #007acc; /* リンクの色 */
+  font-weight: bold; /* リンクを強調 */
+}
+
+.terms-list li a:hover {
+  text-decoration: underline; /* ホバー時に下線を追加 */
+  color: #005a99; /* ホバー時の色を変更 */
+}

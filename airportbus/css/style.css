@@ -1,0 +1,451 @@
+/******************************************************************
+Site Name:
+Author:
+
+Stylesheet: (compiled) + route-map custom override
+
+******************************************************************/
+
+/* NOTE: value of "padding-box" is only supported in Gecko. */
+
+/* =========================================================
+   section03 / route-map（既存）
+   ========================================================= */
+
+#section03 #route-map {
+  flex-direction: row;
+  margin-top: 36px;
+  margin-bottom: 40px;
+}
+
+#section03 #route-map div {
+  position: relative;
+  flex-grow: 0;
+}
+
+/* 既存：最初の8要素に余白を付与 */
+#section03 #route-map div:nth-of-type(-n+8) {
+  margin-right: 19px;
+}
+
+/* 既存：最初の8要素に上り矢印（赤）を付与 */
+#section03 #route-map div:nth-of-type(-n+8)::before {
+  content: url(../images/09_stop_nobori.png);
+  position: absolute;
+  top: 40px;
+  right: -16px;
+}
+
+/* ★ 既存の下り矢印（青）は個別制御するため、デフォルトでは非表示 */
+#section03 #route-map div:nth-of-type(-n+8)::after {
+  content: none;
+  display: none;
+}
+
+/* =========================================================
+   ★ 下り矢印の個別制御
+   ========================================================= */
+
+/* 1) 高知駅バスターミナル（1番目）：通常の下り矢印 */
+#section03 #route-map div:nth-of-type(1)::after {
+  content: url(../images/09_stop_kudari.png) !important;
+  position: absolute !important;
+  bottom: 40px !important;
+  right: -16px !important;
+  display: block !important;
+}
+
+/* 2) 高知駅前（2番目）：通常の下り矢印 */
+#section03 #route-map div:nth-of-type(2)::after {
+  content: url(../images/09_stop_kudari.png) !important;
+  position: absolute !important;
+  bottom: 40px !important;
+  right: -16px !important;
+  display: block !important;
+}
+
+/* 3) 高知橋：下り矢印なし（スキップ区間） */
+#section03 #route-map div.kochi-bridge::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* 4) 蓮池町通：長い青線（スキップ表示） */
+#section03 #route-map div.hasuike-under::after {
+  content: url(../images/09_stop_kudari_tobashi.png) !important;
+  position: absolute !important;
+  bottom: 40px !important;
+  right: -16px !important;
+  top: auto !important;
+  left: auto !important;
+  transform: none !important;
+  display: block !important;
+  pointer-events: none !important;
+  z-index: 0 !important;
+}
+
+/* 5) 北はりまや橋：下り矢印なし（スキップ終点） */
+#section03 #route-map div.down-long::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* 6) はりまや橋/はりまや橋観光バスターミナル：通常の下り矢印 */
+#section03 #route-map div.harimaya-group::after {
+  content: url(../images/09_stop_kudari.png) !important;
+  position: absolute !important;
+  bottom: 40px !important;
+  right: -16px !important;
+  display: block !important;
+  pointer-events: none !important;
+  z-index: 0 !important;
+}
+
+/* 7) 菜園場（8番目）：通常の下り矢印 */
+#section03 #route-map div:nth-of-type(8)::after {
+  content: url(../images/09_stop_kudari.png) !important;
+  position: absolute !important;
+  bottom: 40px !important;
+  right: -16px !important;
+  display: block !important;
+}
+
+/* 余白は既存のまま維持 */
+#section03 #route-map div.kochi-bridge {
+  margin-right: 19px;
+}
+
+#section03 #route-map div.hasuike-under {
+  margin-right: 19px;
+}
+
+#section03 #route-map div.down-long {
+  margin-right: 19px;
+}
+
+#section03 #route-map div.harimaya-group {
+  margin-right: 19px;
+}
+
+/* =========================================================
+   map / attention / sidenote（既存）
+   ========================================================= */
+
+#section03 #map {
+  margin-bottom: 24px;
+}
+
+#section03 #map p {
+  margin: 0 0 0.5em 0;
+}
+
+#section03 #attention p {
+  margin: 0 0 0.5em 0;
+}
+
+#section03 #attention p:nth-of-type(2) {
+  font-size: 0.75em;
+}
+
+#section03 #sidenote {
+  margin-top: 18px;
+  font-size: 0.9em;
+}
+
+/* =========================================================
+   section04 / bus-stop（既存）
+   ========================================================= */
+
+#section04 #bus-stop h4::before {
+  content: url(../images/09_icon02.png);
+}
+
+#section04 #bus-stop>div {
+  margin-bottom: 55px;
+}
+
+#section04 #bus-stop>div h5 {
+  color: #e83a3a;
+  font-size: 1.2em;
+  margin: 0;
+  font-weight: bold;
+}
+
+#section04 #bus-stop .num5 {
+  flex-direction: row;
+}
+
+#section04 #bus-stop .num5 div {
+  max-width: 130px;
+  flex-basis: 130px;
+}
+
+#section04 #bus-stop .num4 {
+  flex-direction: row;
+}
+
+#section04 #bus-stop .num4 div {
+  max-width: 140px;
+  flex-basis: 140px;
+}
+
+/* =========================================================
+   section05 / fare（既存）
+   ========================================================= */
+
+#section05 #fare h4::before {
+  content: url(../images/09_icon04.png);
+}
+
+#section05 #fare h5 {
+  font-size: 1em;
+  font-weight: bold;
+  margin: 0;
+}
+
+#section05 #fare>div {
+  margin-bottom: 42px;
+}
+
+#section05 #fare .diagram {
+  flex: none;
+  width: 297px;
+  margin-left: 32px;
+}
+
+#section05 #fare .table {
+  border: 1px solid #000;
+  background-color: #ffffff;
+  margin-bottom: 0px;
+}
+
+#section05 #fare .table .table-row {
+  display: -webkit-flexbox;
+  display: flex;
+  border-bottom: 1px solid #000;
+}
+
+#section05 #fare .table .table-row:nth-of-type(2) {
+  background-color: #fff1e0;
+}
+
+#section05 #fare .table .table-row:nth-of-type(3) {
+  background-color: #ffe9e9;
+}
+
+#section05 #fare .table .table-row:nth-last-of-type(1) {
+  border-bottom: none;
+}
+
+#section05 #fare .table .table-row .table-cell {
+  flex: none;
+  font-size: 0.9em;
+  padding: 0.3em 0.1em;
+  border-right: 1px solid #000;
+}
+
+#section05 #fare .table .table-row .table-cell:nth-of-type(1) {
+  width: 33%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  border-right-style: hidden;
+}
+
+#section05 #fare .table .table-row .table-cell:nth-of-type(2) {
+  width: 42%;
+  text-align: center;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+#section05 #fare .table .table-row .table-cell:nth-of-type(3) {
+  width: 25%;
+  text-align: center;
+  border-right: none;
+}
+
+#section05 #fare .table .table-row .table-cell .kukan1 {
+  text-align: right;
+}
+
+#section05 #fare .table .large {
+  font-size: 22px;
+}
+
+#section05 #fare .table .small {
+  font-size: 12px;
+}
+
+#section05 #fare .table2 {
+  border: 1px solid #000;
+  background-color: #ffffff;
+}
+
+#section05 #fare .table2 .table-row {
+  display: -webkit-flexbox;
+  display: flex;
+  border-bottom: 1px solid #000;
+}
+
+#section05 #fare .table2 .table-row:nth-last-of-type(1) {
+  border-bottom: none;
+}
+
+#section05 #fare .table2 .table-row .table-cell {
+  flex: none;
+  font-size: 0.9em;
+  padding: 0.5em 0.1em;
+  border-right: 1px solid #000;
+}
+
+#section05 #fare .table2 .table-row .table-cell:nth-of-type(1) {
+  width: 35%;
+  font-weight: bold;
+  text-align: center;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+#section05 #fare .table2 .table-row .table-cell:nth-of-type(2) {
+  width: 20%;
+  font-weight: bold;
+  font-size: 24px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  border-right-style: hidden;
+}
+
+#section05 #fare .table2 .table-row .table-cell:nth-of-type(3) {
+  width: 45%;
+  border-right: none;
+  padding-left: 1em;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+#section05 #fare .table2 .large {
+  font-size: 22px;
+}
+
+/* =========================================================
+   section06 / others（既存）
+   ========================================================= */
+
+#section06 #others h4::before {
+  content: url(../images/09_icon05.png);
+}
+
+#section06 #others ul {
+  list-style-type: disc;
+  margin-left: 2em;
+}
+
+#section06 #others ul .contact {
+  font-weight: bold;
+}
+
+#section06 #others dl dt {
+  clear: left;
+  float: left;
+  width: 8em;
+  line-height: 1.2em;
+}
+
+#section06 #others dl dd {
+  padding-left: 8em;
+  line-height: 1.2em;
+}
+
+#section06 #others .guide {
+  float: right;
+}
+
+/* =========================================================
+   canvas_wrapper / map-canvas（既存）
+   ========================================================= */
+
+#canvas_wrapper {
+  max-width: 90%;
+  min-width: 280px;
+  padding: 4px;
+  border: 1px solid #CCC;
+  margin: auto;
+  width: 500px;
+}
+
+#map-canvas {
+  height: 350px;
+  width: 100%;
+}
+
+/* SP微調整 */
+@media (max-width: 768px) {
+  #section03 #route-map div.hasuike-under::after {
+    bottom: 40px !important;
+    right: -16px !important;
+  }
+
+  #section03 #route-map div.harimaya-group::after {
+    bottom: 40px !important;
+    right: -16px !important;
+  }
+}
+
+/* 5) 北はりまや橋：通常の短い下り矢印を表示 */
+#section03 #route-map div.down-long::after {
+  content: url(../images/09_stop_kudari.png) !important;
+  position: absolute !important;
+  bottom: 40px !important;
+  right: -16px !important;
+  display: block !important;
+  pointer-events: none !important;
+  z-index: 0 !important;
+}
+
+/* 7) 菜園場：通常の下り矢印 */
+#section03 #route-map div.saien-ba::after {
+  content: url(../images/09_stop_kudari.png) !important;
+  position: absolute !important;
+  bottom: 40px !important;
+  right: -16px !important;
+  display: block !important;
+  pointer-events: none !important;
+  z-index: 0 !important;
+}
+
+/* 菜園場の余白 */
+#section03 #route-map div.saien-ba {
+  margin-right: 19px;
+}

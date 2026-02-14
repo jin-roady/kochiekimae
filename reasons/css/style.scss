@@ -1,0 +1,212 @@
+@import "../../library/scss/partials/variables";
+@import "../../library/scss/partials/mixins";
+
+#section01 {
+  .photo {
+    flex: none;
+
+    div {
+      margin: 0 auto;
+      width: 181px;
+    }
+
+    @include mq-sp() {
+      width: 181px;
+      margin-left: 45px;
+    }
+  }
+}
+
+#section02 {
+  h4 {
+    color: #e83a3a;
+    font-size: 1.45em;
+    position: relative;
+    padding-left: 60px;
+    background: linear-gradient(transparent 50%, #fde6dc 50%);
+
+    &::before {
+      position: absolute;
+      top: -15px;
+      left: 0;
+    }
+
+  }
+
+  #point1 {
+    h4::before {
+      content: url(../images/riyuu_icon_01.png) ;
+    }
+  }
+
+  #point2 {
+    h4::before {
+      content: url(../images/riyuu_icon_02.png) ;
+    }
+  }
+
+  #point3 {
+    h4::before {
+      content: url(../images/riyuu_icon_03.png) ;
+    }
+  }
+
+  #point4 {
+    h4::before {
+      content: url(../images/riyuu_icon_04.png) ;
+    }
+  }
+
+  #point5 {
+    h4::before {
+      content: url(../images/riyuu_icon_05.png) ;
+    }
+  }
+
+  #point6 {
+    h4::before {
+      content: url(../images/riyuu_icon_06.png) ;
+    }
+  }
+
+  #point7 {
+    h4::before {
+      content: url(../images/riyuu_icon_07.png) ;
+    }
+  }
+
+  .point {
+    font-size: 0.9em;
+    margin-bottom: 36px;
+
+    div:first-child {
+      margin-bottom: 24px;
+    }
+
+    .photo {
+      flex: none;
+      text-align: center;
+
+      @include mq-sp() {
+        text-align: left;
+        width: 220px;
+        margin-right: 20px;
+      }
+    }
+  }
+}
+
+#section03 {
+  .staff {
+    border-radius: 5px;
+    border-style: solid;
+    border-width: 2px;
+    border-color:  #f79619;
+    box-sizing: border-box;
+    background-color:  #ffffff;
+    padding: 12px;
+    margin-bottom: 18px;
+
+    > div {
+      flex-direction: column;
+      @include mq-pc() {
+        flex-direction: row;
+      }
+    }
+
+    dl {
+      width: 100%;
+      height: 30px;
+      line-height: 30px;
+      border-bottom: 2px solid #f79619;
+      margin: 16px 0;
+    }
+
+    dt{
+      width: 150px;
+      float: left;
+      text-align: left;
+      color:  #fff;
+      font-weight: bold;
+      background-color: #f79619;
+      padding-left: 0.5em
+    }
+    dd {
+      position: relative;
+      margin-left: 150px;
+      color:  #f79619;
+      font-weight: bold;
+      text-align: center;
+      padding-left: 30px;
+
+      &::before {
+        content: "";
+        position: absolute;
+        left: 0px;
+        margin: auto;
+        border-style: solid;
+        border-color: transparent transparent #f79619 transparent;
+        border-width: 0 30px 30px 0;
+      }
+    }
+
+    .staff-title {
+      margin: 0;
+      font-weight: bold;
+    }
+
+    .staff-comment {
+      font-size: 0.9em;
+    }
+
+    .photo {
+      flex: none;
+      text-align: center;
+
+      @include mq-pc() {
+        width: 209px;
+        text-align: left;
+        margin-left: 16px;
+      }
+    }
+  }
+}
+
+#section04 {
+  .flex {
+    flex-direction: column-reverse;
+
+    @include mq-sp() {
+      flex-direction: row;
+    }
+  }
+
+  .safety {
+    border-bottom: 2px dotted #ababab;
+    padding: 24px 0;
+
+    .safety-title {
+      font-size: 1.3em;
+      font-weight: bold;
+      color: #209437;
+      border-bottom: 2px solid #209437;
+      margin-bottom: 5px;
+    }
+
+    .safety-content {
+      font-size: 0.9em;
+    }
+
+    .photo {
+      min-width: 220px;
+      align-items: center;
+      justify-content: center;
+      margin-top: 20px;
+
+      @include mq-sp() {
+        margin-right: 20px;
+        flex-basis: 220px;
+      }
+    }
+  }
+}

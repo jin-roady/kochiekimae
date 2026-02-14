@@ -1,0 +1,310 @@
+@import "../../library/scss/partials/variables";
+@import "../../library/scss/partials/mixins";
+
+
+#section03 {
+  #route-map {
+    flex-direction: row;
+    margin-top: 36px;
+    margin-bottom: 40px;
+
+    div {
+      position: relative;
+      flex-grow: 0;
+
+      &:nth-of-type(-n+8) {
+        margin-right: 19px;
+
+        &::before {
+          content: url(../images/09_stop_nobori.png);
+          position: absolute;
+          top: 40px;
+          right: -16px;
+        }
+
+        &::after {
+          content: url(../images/09_stop_kudari.png);
+          position: absolute;
+          bottom: 40px;
+          right: -16px;
+        }
+      }
+    }
+  }
+
+  #map {
+    margin-bottom: 24px;
+
+    p {
+      margin: 0 0 0.5em 0;
+    }
+  }
+
+  #attention {
+    p {
+      margin: 0 0 0.5em 0;
+
+      &:nth-of-type(2) {
+        font-size: 0.75em;
+      }
+    }
+  }
+  #sidenote {
+    margin-top: 18px;
+    font-size: 0.9em;
+  }
+}
+
+#section04 {
+  #bus-stop {
+    h4::before {
+      content: url(../images/09_icon02.png);
+    }
+
+    > div {
+      margin-bottom: 55px;
+
+      h5 {
+        color:  #e83a3a;
+        font-size: 1.2em;
+        margin: 0;
+        font-weight: bold;
+      }
+    }
+
+    .num5 {
+        flex-direction: row;
+
+        div {
+          max-width: 130px;
+          flex-basis: 130px;
+        }
+    }
+
+    .num4 {
+        flex-direction: row;
+        div {
+          max-width: 140px;
+          flex-basis: 140px;
+        }
+    }
+  }
+}
+
+#section05 {
+  #fare {
+    h4::before {
+      content: url(../images/09_icon04.png);
+    }
+
+    h5 {
+      font-size: 1em;
+      font-weight: bold;
+      margin: 0;
+    }
+
+    > div {
+      margin-bottom: 42px;
+    }
+
+
+    .diagram {
+      flex:none;
+      width: 297px;
+      margin-left: 32px;
+    }
+
+    .table {
+      border: 1px solid #000;
+      background-color:  #ffffff;
+      margin-bottom: 0px;
+
+      .table-row {
+        display: -webkit-flexbox;
+        display: flex;
+        border-bottom: 1px solid #000;
+
+        &:nth-of-type(2) {
+          background-color:  #fff1e0;
+        }
+
+        &:nth-of-type(3) {
+          background-color:  #ffe9e9;
+        }
+
+        &:nth-last-of-type(1) {
+          border-bottom: none;
+        }
+
+        .table-cell {
+          flex:none;
+          font-size: 0.9em;
+          padding: 0.3em 0.1em;
+          border-right: 1px solid #000;
+
+          &:nth-of-type(1) {
+            width: 33%;
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-pack: center;
+                -ms-flex-pack: center;
+                    justify-content: center;
+            -webkit-box-align: center;
+                -ms-flex-align: center;
+                    align-items: center;
+            border-right-style: hidden;
+          }
+
+          &:nth-of-type(2) {
+            width: 42%;
+            text-align: center;
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-pack: center;
+                -ms-flex-pack: center;
+                    justify-content: center;
+            -webkit-box-align: center;
+                -ms-flex-align: center;
+                    align-items: center;
+          }
+
+
+          &:nth-of-type(3) {
+            width: 25%;
+            text-align: center;
+            border-right: none;
+          }
+
+          .kukan1 {
+            text-align: right;
+          }
+        }
+      }
+
+      .large {
+        font-size: 22px;
+      }
+
+      .small {
+        font-size: 12px;
+      }
+    }
+
+    .table2 {
+      border: 1px solid #000;
+      background-color:  #ffffff;
+
+      .table-row {
+        display: -webkit-flexbox;
+        display: flex;
+        border-bottom: 1px solid #000;
+
+        &:nth-last-of-type(1) {
+          border-bottom: none;
+        }
+
+        .table-cell {
+          flex:none;
+          font-size: 0.9em;
+          padding: 0.5em 0.1em;
+          border-right: 1px solid #000;
+
+          &:nth-of-type(1) {
+            width: 35%;
+            font-weight: bold;
+            text-align: center;
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-pack: center;
+                -ms-flex-pack: center;
+                    justify-content: center;
+            -webkit-box-align: center;
+                -ms-flex-align: center;
+                    align-items: center;
+          }
+
+          &:nth-of-type(2) {
+            width: 20%;
+            font-weight: bold;
+            font-size: 24px;
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-pack: center;
+                -ms-flex-pack: center;
+                    justify-content: center;
+            -webkit-box-align: center;
+                -ms-flex-align: center;
+                    align-items: center;
+            border-right-style: hidden;
+          }
+
+          &:nth-of-type(3) {
+            width: 45%;
+            border-right: none;
+            padding-left: 1em;
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-align: center;
+                -ms-flex-align: center;
+                    align-items: center;
+            }
+        }
+      }
+
+      .large {
+        font-size: 22px;
+      }
+    }
+  }
+}
+#section06 {
+  #others {
+    h4::before {
+      content: url(../images/09_icon05.png);
+    }
+
+    ul {
+      list-style-type: disc;
+      margin-left: 2em;
+
+      .contact {
+        font-weight: bold;
+      }
+    }
+
+    dl {
+      dt {
+        clear: left;
+        float: left;
+        width: 8em;
+        line-height: 1.2em;
+      }
+      dd {
+        padding-left: 8em;
+        line-height: 1.2em;
+      }
+    }
+    .guide {
+      float: right;
+    }
+  }
+}
+
+#canvas_wrapper {
+  max-width: 90%;
+  min-width: 280px;
+  padding: 4px;
+  border: 1px solid #CCC;
+  margin: auto;
+  width: 500px;
+}
+
+#map-canvas {
+  height: 350px;
+  width: 100%;
+}

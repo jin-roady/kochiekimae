@@ -1,0 +1,296 @@
+/******************************************************************
+Site Name:
+Author:
+
+Stylesheet: Variables
+
+Here is where we declare all our variables like colors, fonts,
+base values, and defaults. We want to make sure this file ONLY
+contains variables that way our files don't get all messy.
+No one likes a mess.
+
+******************************************************************/
+/*********************
+COLORS
+Need help w/ choosing your colors? Try this site out:
+http://0to255.com/
+*********************/
+/*
+Here's a great tutorial on how to
+use color variables properly:
+http://sachagreif.com/sass-color-variables/
+*/
+/******************************************************************
+Site Name:
+Author:
+
+Stylesheet: Mixins Stylesheet
+
+This is where you can take advantage of Sass' great features: Mixins.
+I won't go in-depth on how they work exactly,
+there are a few articles below that will help do that. What I will
+tell you is that this will help speed up simple changes like
+changing a color or adding CSS3 techniques gradients.
+
+A WORD OF WARNING: It's very easy to overdo it here. Be careful and
+remember less is more.
+
+Helpful:
+http://sachagreif.com/useful-sass-mixins/
+http://thesassway.com/intermediate/leveraging-sass-mixins-for-cleaner-code
+http://web-design-weekly.com/blog/2013/05/12/handy-sass-mixins/
+
+******************************************************************/
+/*********************
+TRANSITION
+*********************/
+/*
+I totally rewrote this to be cleaner and easier to use.
+You'll need to be using Sass 3.2+ for these to work.
+Thanks to @anthonyshort for the inspiration on these.
+USAGE: @include transition(all 0.2s ease-in-out);
+*/
+/*********************
+CSS3 GRADIENTS
+Be careful with these since they can
+really slow down your CSS. Don't overdo it.
+*********************/
+/* @include css-gradient(#dfdfdf,#f8f8f8); */
+/*********************
+BOX SIZING
+*********************/
+/* @include box-sizing(border-box); */
+/* NOTE: value of "padding-box" is only supported in Gecko. So
+probably best not to use it. I mean, were you going to anyway? */
+#section01 #all-flow {
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: row;
+  flex-direction: row;
+  margin-bottom: 68px;
+  flex-wrap: wrap;
+}
+
+@media (min-width: 481px) {
+  #section01 #all-flow {
+    flex-wrap: nowrap;
+  }
+  #section01 #all-flow .contact div {
+    width: 45%;
+  }
+}
+
+#section01 #all-flow div {
+  margin-bottom: 20px;
+}
+
+#section01 #flow-steps .contact {
+  flex-direction: column;
+}
+
+#section01 #flow-steps .contact div {
+  text-align: center;
+}
+
+@media (min-width: 1000px) {
+  #section01 #flow-steps .contact {
+    flex-direction: row;
+  }
+}
+
+#section01 #flow-steps .table {
+  border: 1px solid #000;
+}
+
+#section01 #flow-steps .table .table-row {
+  display: -webkit-flexbox;
+  display: flex;
+}
+
+#section01 #flow-steps .table .table-row .table-cell {
+  flex: none;
+  width: 25%;
+  padding: 0.5em 0.1em;
+  font-size: 0.7em;
+  text-align: center;
+  border-right: 1px solid #000;
+}
+
+#section01 #flow-steps .table .table-row .table-cell:nth-last-of-type(1) {
+  border-right: none;
+}
+
+#section01 #flow-steps .table .th {
+  border-bottom: 1px solid #000;
+}
+
+#section01 #flow-steps .table .th .table-cell {
+  background-color: #eaeaea;
+}
+
+#section01 #flow-steps .table .per20 {
+  background-color: #ffddb1;
+}
+
+#section01 #flow-steps .table .per30 {
+  background-color: #ffc479;
+}
+
+#section01 #flow-steps .table .per50 {
+  background-color: #ffb960;
+}
+
+#section01 #flow-steps .table span {
+  font-size: 20px;
+}
+
+#section01 #flow-steps .table .title {
+  font-size: 16px;
+}
+
+#section01 #flow-steps .item {
+  position: relative;
+  border-radius: 5px;
+  border-style: solid;
+  border-width: 3px;
+  border-color: #209437;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  padding: 3px;
+  margin-bottom: 52px;
+}
+
+#section01 #flow-steps .item::before {
+  content: url("../images/arrow.png");
+  position: absolute;
+  bottom: -60px;
+  left: 50%;
+  -webkit-transform: translate(-50%, 0%);
+  transform: translate(-50%, 0%);
+}
+
+@media (min-width: 481px) {
+  #section01 #flow-steps .item::before {
+    left: 46px;
+    -webkit-transform: translate(0%, 0%);
+    transform: translate(0%, 0%);
+  }
+}
+
+#section01 #flow-steps .item:nth-last-of-type(1) {
+  margin-bottom: 0;
+}
+
+#section01 #flow-steps .item:nth-last-of-type(1)::before {
+  content: '';
+}
+
+#section01 #flow-steps .item > div:nth-of-type(1) {
+  min-height: 102px;
+  flex: 1;
+  border-radius: 5px;
+  background-color: #209437;
+  flex-direction: row;
+}
+
+@media (min-width: 481px) {
+  #section01 #flow-steps .item > div:nth-of-type(1) {
+    min-width: 134px;
+    min-height: 260px;
+    flex-direction: column;
+  }
+}
+
+#section01 #flow-steps .item > div:nth-of-type(1) > div:nth-of-type(1) > div {
+  width: 100%;
+  height: 77px;
+  margin: 12px 0 0 20px;
+  position: relative;
+}
+
+#section01 #flow-steps .item > div:nth-of-type(1) > div:nth-of-type(1) > div p {
+  display: inline-block;
+  position: absolute;
+  top: 50%;
+  left: 80px;
+  -webkit-transform: translate(0%, -50%);
+  transform: translate(0%, -50%);
+  margin: 0;
+  color: #fff;
+  font-size: 1.2em;
+}
+
+#section01 #flow-steps .item > div:nth-of-type(1) > div:nth-of-type(2) {
+  display: block;
+  flex-grow: 0;
+  position: relative;
+  width: 134px;
+  height: 102px;
+}
+
+#section01 #flow-steps .item > div:nth-of-type(1) > div:nth-of-type(2) img {
+  position: absolute;
+  bottom: 0px;
+  right: 20px;
+}
+
+@media (min-width: 481px) {
+  #section01 #flow-steps .item > div:nth-of-type(1) > div:nth-of-type(1) {
+    height: calc(100% - 102px);
+    flex: none;
+    position: relative;
+  }
+  #section01 #flow-steps .item > div:nth-of-type(1) > div:nth-of-type(1) > div {
+    display: block;
+    position: absolute;
+    width: 134px;
+    height: auto;
+    top: 50%;
+    left: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    text-align: center;
+    margin: 0;
+  }
+  #section01 #flow-steps .item > div:nth-of-type(1) > div:nth-of-type(1) > div p {
+    display: block;
+    position: relative;
+    top: 0;
+    left: 0;
+    -webkit-transform: none;
+    transform: none;
+    font-size: 0.9em;
+  }
+  #section01 #flow-steps .item > div:nth-of-type(1) > div:nth-of-type(2) img {
+    position: absolute;
+    bottom: 0px;
+    left: 50%;
+    -webkit-transform: translate(-50%, 0%);
+    transform: translate(-50%, 0%);
+  }
+}
+
+#section01 #flow-steps .item > div:nth-of-type(2) {
+  padding: 15px;
+}
+
+#section01 #flow-steps .item > div:nth-of-type(2) h4 {
+  color: #209437;
+  line-height: 2em;
+}
+
+#section01 #flow-steps .item > div:nth-of-type(2) img {
+  padding: 2px;
+}
+
+@media (min-width: 1000px) {
+  #section01 #flow-steps .item > div:nth-of-type(2) img {
+    padding: 0;
+  }
+}
+
+@media (min-width: 481px) {
+  #section01 #flow-steps .item > div:nth-of-type(2) {
+    min-width: calc(100% - 134px);
+  }
+}

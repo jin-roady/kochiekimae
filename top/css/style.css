@@ -1,0 +1,112 @@
+/******************************************************************
+Site Name:
+Author:
+
+Stylesheet: Variables
+
+Here is where we declare all our variables like colors, fonts,
+base values, and defaults. We want to make sure this file ONLY
+contains variables that way our files don't get all messy.
+No one likes a mess.
+
+******************************************************************/
+/*********************
+COLORS
+Need help w/ choosing your colors? Try this site out:
+http://0to255.com/
+*********************/
+/*
+Here's a great tutorial on how to
+use color variables properly:
+http://sachagreif.com/sass-color-variables/
+*/
+/******************************************************************
+Site Name:
+Author:
+
+Stylesheet: Mixins Stylesheet
+
+This is where you can take advantage of Sass' great features: Mixins.
+I won't go in-depth on how they work exactly,
+there are a few articles below that will help do that. What I will
+tell you is that this will help speed up simple changes like
+changing a color or adding CSS3 techniques gradients.
+
+A WORD OF WARNING: It's very easy to overdo it here. Be careful and
+remember less is more.
+
+Helpful:
+http://sachagreif.com/useful-sass-mixins/
+http://thesassway.com/intermediate/leveraging-sass-mixins-for-cleaner-code
+http://web-design-weekly.com/blog/2013/05/12/handy-sass-mixins/
+
+******************************************************************/
+/*********************
+TRANSITION
+*********************/
+/*
+I totally rewrote this to be cleaner and easier to use.
+You'll need to be using Sass 3.2+ for these to work.
+Thanks to @anthonyshort for the inspiration on these.
+USAGE: @include transition(all 0.2s ease-in-out);
+*/
+/*********************
+CSS3 GRADIENTS
+Be careful with these since they can
+really slow down your CSS. Don't overdo it.
+*********************/
+/* @include css-gradient(#dfdfdf,#f8f8f8); */
+/*********************
+BOX SIZING
+*********************/
+/* @include box-sizing(border-box); */
+/* NOTE: value of "padding-box" is only supported in Gecko. So
+probably best not to use it. I mean, were you going to anyway? */
+#slider {
+  background-color: #209437;
+}
+
+#slider img {
+  max-width: 100%;
+}
+
+#slide-nav {
+  pointer-events: none;
+}
+
+#slide-nav .slick-arrow {
+  pointer-events: auto;
+}
+
+section {
+  margin-bottom: 45px;
+}
+
+#section01 {
+  font-size: 1.1em;
+}
+
+#section01 .top-title {
+  font-size: 1.4em;
+}
+
+#top01 img:nth-of-type(1) {
+  margin-bottom: 45px;
+}
+
+.top-flex {
+  font-size: 0.9em;
+  margin: 0 auto 45px auto;
+}
+
+.top-flex div {
+  max-width: 325px;
+  -ms-flex-preferred-size: 325px;
+  flex-basis: 325px;
+}
+
+.top-flex div p {
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}

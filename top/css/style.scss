@@ -1,0 +1,45 @@
+@import "../../library/scss/partials/variables";
+@import "../../library/scss/partials/mixins";
+
+#slider {
+  background-color:  #209437;
+
+  img {
+    max-width: 100%;
+  }
+}
+
+section {
+  margin-bottom: 45px;
+}
+
+#section01 {
+  font-size: 1.1em;
+
+  .top-title {
+    font-size: 1.4em;
+  }
+}
+
+#top01 {
+  img:nth-of-type(1){
+    margin-bottom: 45px;
+  }
+}
+
+.top-flex {
+  font-size: 0.9em;
+  margin: 0 auto 45px auto;
+
+  div {
+    max-width: 325px;
+    -ms-flex-preferred-size: 325px;
+    flex-basis: 325px;
+
+    p {
+      margin:0;
+      padding: 0;
+      text-align: left;
+    }
+  }
+}

@@ -1,0 +1,190 @@
+/******************************************************************
+Site Name:
+Author:
+
+Stylesheet: Variables
+
+Here is where we declare all our variables like colors, fonts,
+base values, and defaults. We want to make sure this file ONLY
+contains variables that way our files don't get all messy.
+No one likes a mess.
+
+******************************************************************/
+/*********************
+COLORS
+Need help w/ choosing your colors? Try this site out:
+http://0to255.com/
+*********************/
+/*
+Here's a great tutorial on how to
+use color variables properly:
+http://sachagreif.com/sass-color-variables/
+*/
+/******************************************************************
+Site Name:
+Author:
+
+Stylesheet: Mixins Stylesheet
+
+This is where you can take advantage of Sass' great features: Mixins.
+I won't go in-depth on how they work exactly,
+there are a few articles below that will help do that. What I will
+tell you is that this will help speed up simple changes like
+changing a color or adding CSS3 techniques gradients.
+
+A WORD OF WARNING: It's very easy to overdo it here. Be careful and
+remember less is more.
+
+Helpful:
+http://sachagreif.com/useful-sass-mixins/
+http://thesassway.com/intermediate/leveraging-sass-mixins-for-cleaner-code
+http://web-design-weekly.com/blog/2013/05/12/handy-sass-mixins/
+
+******************************************************************/
+/*********************
+TRANSITION
+*********************/
+/*
+I totally rewrote this to be cleaner and easier to use.
+You'll need to be using Sass 3.2+ for these to work.
+Thanks to @anthonyshort for the inspiration on these.
+USAGE: @include transition(all 0.2s ease-in-out);
+*/
+/*********************
+CSS3 GRADIENTS
+Be careful with these since they can
+really slow down your CSS. Don't overdo it.
+*********************/
+/* @include css-gradient(#dfdfdf,#f8f8f8); */
+/*********************
+BOX SIZING
+*********************/
+/* @include box-sizing(border-box); */
+/* NOTE: value of "padding-box" is only supported in Gecko. So
+probably best not to use it. I mean, were you going to anyway? */
+.wpcf7-form dl {
+  border-bottom: 2px dotted #a4a4a4;
+  padding-bottom: 34px;
+}
+
+.wpcf7-form dt {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+@media (min-width: 481px) {
+  .wpcf7-form dt {
+    float: left;
+    width: 13em;
+    clear: both;
+  }
+}
+
+.wpcf7-form dd {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  font-size: 1em;
+}
+
+@media (min-width: 481px) {
+  .wpcf7-form dd {
+    padding-left: 13em;
+  }
+  .wpcf7-form dd br {
+    display: none;
+  }
+}
+
+.wpcf7-form .req {
+  color: #e83a3a;
+}
+
+.wpcf7-form .ninzu {
+  display: inline-block;
+  margin-right: 1em;
+}
+
+.wpcf7-form .shuppatu-name, .wpcf7-form .kichaku-name {
+  display: inline-block;
+  margin-bottom: -8px;
+}
+
+.wpcf7-form .shuppatu-address, .wpcf7-form .kichaku-address {
+  display: inline-block;
+}
+
+.wpcf7-form .mokuteki-name1 {
+  display: inline-block;
+  margin-bottom: 7px;
+  margin-left: 1em;
+  width: 75%;
+}
+
+.wpcf7-form .mokuteki-name2 {
+  display: inline-block;
+  margin-bottom: 7px;
+  margin-left: 2em;
+  width: 75%;
+}
+
+.wpcf7-form .mokuteki-address {
+  display: inline-block;
+  margin-left: 3.2em;
+  width: 75%;
+}
+
+.wpcf7-form .mokuteki-note {
+  margin-top: -18px;
+  font-size: 0.8em;
+}
+
+.wpcf7-form .shuppatu-month, .wpcf7-form .shuppatu-day, .wpcf7-form .kichaku-month, .wpcf7-form .kichaku-day {
+  width: 60px;
+  display: inline-block;
+  margin-right: 1em;
+}
+
+.wpcf7-form .shuppatu-year, .wpcf7-form .shuppatu-hour, .wpcf7-form .kichaku-year, .wpcf7-form .kichaku-hour,
+.wpcf7-form .fukuro-hour, .wpcf7-form .fukuro-min {
+  width: 80px;
+  display: inline-block;
+  margin-right: 1em;
+}
+
+.wpcf7-form .day2-shuppatu-hour, .wpcf7-form .day2-kichaku-hour,
+.wpcf7-form .day3-shuppatu-hour, .wpcf7-form .day3-kichaku-hour,
+.wpcf7-form .day4-shuppatu-hour, .wpcf7-form .day4-kichaku-hour,
+.wpcf7-form .day5-shuppatu-hour, .wpcf7-form .day5-kichaku-hour {
+  width: 80px;
+  display: inline-block;
+  margin-right: 1em;
+}
+
+.wpcf7-form .submit-wrap {
+  text-align: center;
+}
+
+.wpcf7-form .submit-wrap .submit-msg {
+  display: inline-block;
+  text-align: left;
+}
+
+.wpcf7-form .submit-wrap .submit-msg .wpcf7-submit {
+  width: 100%;
+  background-color: #f24d48;
+  color: #fff;
+  line-height: 3em;
+}
+
+.adddays {
+  margin: 50px 0;
+}
+
+.adddays .daycount {
+  font-size: 1.2em;
+  margin-bottom: 0;
+}
+
+.ikisaki_btn {
+  margin: 0 0 10px 20px;
+}

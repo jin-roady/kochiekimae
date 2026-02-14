@@ -1,0 +1,126 @@
+@import "../../library/scss/partials/variables";
+@import "../../library/scss/partials/mixins";
+
+.wpcf7-form {
+  dl {
+    border-bottom: 2px dotted #a4a4a4;
+    padding-bottom: 34px;
+  }
+
+  dt {
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+    @include mq-sp() {
+      float:left;
+      width: 13em;
+      clear:both;
+    }
+  }
+
+  dd {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 1em;
+
+    @include mq-sp() {
+      padding-left: 13em;
+
+      br {
+        display: none;
+      }
+    }
+  }
+
+  .req {
+    color:  #e83a3a;
+  }
+
+  .ninzu {
+    display: inline-block;
+    margin-right: 1em;
+  }
+
+  .shuppatu-name, .kichaku-name {
+    display: inline-block;
+    margin-bottom: -8px;
+  }
+
+  .shuppatu-address, .kichaku-address {
+    display: inline-block;
+  }
+
+.mokuteki-name1 {
+  display: inline-block;
+  margin-bottom: 7px;
+  margin-left: 1em;
+  width: 75%;
+}
+
+.mokuteki-name2 {
+  display: inline-block;
+  margin-bottom: 7px;
+  margin-left: 2em;
+  width: 75%;
+}
+
+.mokuteki-address {
+  display: inline-block;
+  margin-left: 3.2em;
+  width: 75%;
+}
+  .mokuteki-note {
+    margin-top: -18px;
+    font-size: 0.8em;
+  }
+
+  .shuppatu-month, .shuppatu-day, .kichaku-month, .kichaku-day {
+    width: 60px;
+    display: inline-block;
+    margin-right: 1em;
+  }
+
+  .shuppatu-year, .shuppatu-hour, .kichaku-year, .kichaku-hour,
+  .fukuro-hour, .fukuro-min {
+    width: 80px;
+    display: inline-block;
+    margin-right: 1em;
+  }
+
+  .day2-shuppatu-hour, .day2-kichaku-hour,
+  .day3-shuppatu-hour, .day3-kichaku-hour,
+  .day4-shuppatu-hour, .day4-kichaku-hour,
+  .day5-shuppatu-hour, .day5-kichaku-hour {
+    width: 80px;
+    display: inline-block;
+    margin-right: 1em;
+  }
+
+  .submit-wrap {
+    text-align: center;
+
+    .submit-msg {
+      display: inline-block;
+      text-align: left;
+
+      .wpcf7-submit {
+        width: 100%;
+        background-color:  #f24d48;
+        color: #fff;
+        line-height: 3em;
+      }
+    }
+  }
+}
+
+.adddays {
+  margin: 50px 0;
+  .daycount {
+    font-size: 1.2em;
+    margin-bottom: 0;
+  }
+}
+
+.ikisaki_btn {
+  margin: 0 0 10px 20px;
+}

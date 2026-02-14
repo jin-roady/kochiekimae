@@ -1,0 +1,62 @@
+@import "../../library/scss/partials/variables";
+@import "../../library/scss/partials/mixins";
+
+.wpcf7-form {
+  dl {
+    border-bottom: 2px dotted #a4a4a4;
+    padding-bottom: 34px;
+  }
+
+  dt {
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+    @include mq-sp() {
+      float:left;
+      width: 13em;
+      clear:both;
+    }
+  }
+
+  dd {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 1em;
+
+    @include mq-sp() {
+      padding-left: 13em;
+
+      br {
+        display: none;
+      }
+    }
+  }
+
+  .req {
+    color:  #e83a3a;
+  }
+
+  .ninzu,
+  .ouro-hour, .ouro-min,
+  .fukuro-hour, .fukuro-min {
+    width: 80px;
+    display: inline-block;
+    margin-right: 1em;
+  }
+
+  .submit-wrap {
+    text-align: center;
+
+    .submit-msg {
+      display: inline-block;
+      text-align: left;
+
+      .wpcf7-submit {
+        width: 100%;
+        background-color:  #f24d48;
+        color: #fff;
+        line-height: 3em;
+      }
+    }
+  }
+}

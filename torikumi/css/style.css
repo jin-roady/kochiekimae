@@ -1,0 +1,285 @@
+/******************************************************************
+Site Name:
+Author:
+
+Stylesheet: Variables
+
+Here is where we declare all our variables like colors, fonts,
+base values, and defaults. We want to make sure this file ONLY
+contains variables that way our files don't get all messy.
+No one likes a mess.
+
+******************************************************************/
+/*********************
+COLORS
+Need help w/ choosing your colors? Try this site out:
+http://0to255.com/
+*********************/
+/*
+Here's a great tutorial on how to
+use color variables properly:
+http://sachagreif.com/sass-color-variables/
+*/
+/******************************************************************
+Site Name:
+Author:
+
+Stylesheet: Mixins Stylesheet
+
+This is where you can take advantage of Sass' great features: Mixins.
+I won't go in-depth on how they work exactly,
+there are a few articles below that will help do that. What I will
+tell you is that this will help speed up simple changes like
+changing a color or adding CSS3 techniques gradients.
+
+A WORD OF WARNING: It's very easy to overdo it here. Be careful and
+remember less is more.
+
+Helpful:
+http://sachagreif.com/useful-sass-mixins/
+http://thesassway.com/intermediate/leveraging-sass-mixins-for-cleaner-code
+http://web-design-weekly.com/blog/2013/05/12/handy-sass-mixins/
+
+******************************************************************/
+/*********************
+TRANSITION
+*********************/
+/*
+I totally rewrote this to be cleaner and easier to use.
+You'll need to be using Sass 3.2+ for these to work.
+Thanks to @anthonyshort for the inspiration on these.
+USAGE: @include transition(all 0.2s ease-in-out);
+*/
+/*********************
+CSS3 GRADIENTS
+Be careful with these since they can
+really slow down your CSS. Don't overdo it.
+*********************/
+/* @include css-gradient(#dfdfdf,#f8f8f8); */
+/*********************
+BOX SIZING
+*********************/
+/* @include box-sizing(border-box); */
+/* NOTE: value of "padding-box" is only supported in Gecko. So
+probably best not to use it. I mean, were you going to anyway? */
+#section01 .photo {
+  flex: none;
+}
+
+#section01 .photo div {
+  margin: 0 auto;
+  width: 181px;
+}
+
+@media (min-width: 481px) {
+  #section01 .photo {
+    width: 181px;
+    margin-left: 45px;
+  }
+}
+
+
+
+#section02 .flex {
+  flex-direction: column-reverse;
+}
+
+#section02 .balloon1 {
+  position: relative;
+  padding: 15px;
+  color: #ffffff;
+  font-size: 20px;
+  background: #209437;
+  margin: 0;
+  text-align: center;
+}
+
+#section02 .balloon1:before {
+  content: '';
+  position: absolute;
+  display: block;
+  width: 0;
+  height: 0;
+  left: 0;
+  right: 0;
+  bottom: -15px;
+  margin: 0 auto;
+  border-top: 15px solid #209437;
+  border-right: 15px solid transparent;
+  border-left: 15px solid transparent;
+}
+
+@media (min-width: 481px) {
+  #section02 .flex {
+    flex-direction: row;
+  }
+}
+
+#section02 .safety {
+  border-bottom: 2px dotted #ababab;
+  padding: 24px 0;
+}
+
+#section02 .safety .safety-title {
+  font-size: 1.3em;
+  font-weight: bold;
+  color: #209437;
+}
+
+#section02 .safety .waku {
+  width: 100%;
+  overflow:hidden;
+  margin-top: 20px;
+}
+
+#section02 .safety .photo {
+  width: 50%;
+  float: left;
+  margin-right: 20px;
+}
+
+#section02 .safety .safety-content {
+  font-size: 0.9em;
+}
+
+
+
+#section03 .flex {
+  flex-direction: column-reverse;
+}
+
+#section03 .balloon1 {
+  position: relative;
+  padding: 15px;
+  color: #ffffff;
+  font-size: 20px;
+  background: #e83a3a;
+  margin: 0;
+  text-align: center;
+}
+
+#section03 .balloon1:before {
+  content: '';
+  position: absolute;
+  display: block;
+  width: 0;
+  height: 0;
+  left: 0;
+  right: 0;
+  bottom: -15px;
+  margin: 0 auto;
+  border-top: 15px solid #e83a3a;
+  border-right: 15px solid transparent;
+  border-left: 15px solid transparent;
+}
+
+@media (min-width: 481px) {
+  #section03 .flex {
+    flex-direction: row;
+  }
+}
+
+#section03 .safety {
+  border-bottom: 2px dotted #ababab;
+  padding: 24px 0;
+}
+
+#section03 .safety .safety-title {
+  font-size: 1.3em;
+  font-weight: bold;
+  color: #e83a3a;
+}
+
+#section03 .safety .waku {
+  width: 100%;
+  overflow:hidden;
+  margin-top: 20px;
+}
+
+#section03 .safety .photo {
+  width: 50%;
+  float: left;
+  margin-right: 20px;
+}
+
+#section03 .safety .safety-content {
+  font-size: 0.9em;
+}
+
+
+
+#section04 .flex {
+  flex-direction: column-reverse;
+}
+
+#section04 .balloon1 {
+  position: relative;
+  padding: 15px;
+  color: #ffffff;
+  font-size: 20px;
+  background: #ff9c00;
+  margin: 0;
+  text-align: center;
+}
+
+#section04 .balloon1:before {
+  content: '';
+  position: absolute;
+  display: block;
+  width: 0;
+  height: 0;
+  left: 0;
+  right: 0;
+  bottom: -15px;
+  margin: 0 auto;
+  border-top: 15px solid #ff9c00;
+  border-right: 15px solid transparent;
+  border-left: 15px solid transparent;
+}
+
+
+@media (min-width: 481px) {
+  #section04 .flex {
+    flex-direction: row;
+  }
+}
+
+#section04 .safety {
+  border-bottom: 2px dotted #ababab;
+  padding: 24px 0;
+}
+
+#section04 .safety .safety-title {
+  font-size: 1.3em;
+  font-weight: bold;
+  color: #ff9c00;
+}
+
+#section04 .safety .waku {
+  width: 100%;
+  overflow:hidden;
+  margin-top: 20px;
+}
+
+#section04 .safety .photo {
+  width: 50%;
+  float: left;
+  margin-right: 20px;
+}
+
+#section04 .safety .safety-content {
+  font-size: 0.9em;
+}
+
+#otoiawase h3 {
+  border-bottom: 2px dotted #444;
+  border-top: 2px dotted #444;
+  padding: 10px 0;
+  color: #444;
+}
+
+#otoiawase p .tel {
+  font-size: 24px;
+  font-weight: bold;
+color: #444;
+}

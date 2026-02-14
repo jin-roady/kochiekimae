@@ -1,0 +1,107 @@
+@import "../../library/scss/partials/variables";
+@import "../../library/scss/partials/mixins";
+
+#section01 {
+  .topcontent {
+    margin-bottom: 80px;
+  }
+
+  .staff {
+    margin-bottom: 40px;
+
+    .item {
+      &:nth-of-type(1) {
+        flex: none;
+        border-radius: 3px;
+        padding: 5px;
+        text-align: center;
+        height: 16em;
+
+        p {
+          display: inline-block;
+          text-align: left;
+          color: #fff;
+          margin: 0;
+
+          span {
+            &:nth-of-type(1) {
+              font-size: 0.9em;
+            }
+
+            &:nth-of-type(2) {
+              font-size: 1.2em;
+            }
+          }
+        }
+
+        @include mq-sp() {
+          width: 230px;
+          margin-right: 20px;
+          padding: 2px;
+        }
+      }
+
+      &:nth-of-type(2) {
+        padding-top: 20px;
+
+        dl {
+          width: 100%;
+          margin: 0 0 16px 0;
+        }
+
+        dt {
+          width: 8em;
+          clear:both;
+          float: left;
+          text-align: center;
+          color:  #fff;
+        }
+        dd {
+          position: relative;
+          margin-left: 9.5em;
+          border-bottom: 2px dotted #ababab;
+        }
+
+        p {
+          span {
+            &:nth-of-type(1) {
+              font-weight: bold;
+            }
+          }
+        }
+
+        @include mq-sp() {
+          padding-top: 0;
+        }
+      }
+    }
+  }
+
+  .orange {
+    .item {
+      &:nth-of-type(1) {
+        background-color:  #f79619;
+      }
+
+      &:nth-of-type(2) {
+        dt {
+        background-color: #f79619;
+        }
+      }
+    }
+  }
+
+  .red {
+    .item {
+      &:nth-of-type(1) {
+        background-color:  #e83a3a;
+      }
+
+      &:nth-of-type(2) {
+        dt {
+        background-color: #e83a3a;
+        }
+      }
+    }
+  }
+}

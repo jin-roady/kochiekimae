@@ -1,0 +1,84 @@
+@import "../../library/scss/partials/variables";
+@import "../../library/scss/partials/mixins";
+
+#section01 {
+
+  .safety-item {
+    position: relative;
+    margin-top: 95px;
+
+    h4 {
+      color:  #209437;
+      font-size: 1.2em;
+      position: absolute;
+      top: -55px;
+
+      @include mq-pc() {
+        line-height: 80px;
+      }
+      padding-left: 80px;
+
+      &::before {
+        position: absolute;
+        top: 0;
+        left: 0;
+      }
+    }
+
+    p {
+      margin-top: 16px;
+    }
+
+    .safety-content {
+      > div {
+        flex-direction: row;
+
+        div {
+          flex: 0 1 auto;
+        }
+      }
+    }
+  }
+
+  .item1 {
+    h4::before {
+      content: url(../images/icon1.png);
+    }
+  }
+
+  .item2 {
+    h4::before {
+      content: url(../images/icon2.png);
+    }
+  }
+
+  .item3 {
+    h4::before {
+      content: url(../images/icon3.png);
+    }
+  }
+
+  .item4 {
+    h4::before {
+      content: url(../images/icon4.png);
+    }
+  }
+
+  .item5 {
+    h4::before {
+      content: url(../images/icon5.png);
+    }
+  }
+
+  .item6 {
+    h4::before {
+      content: url(../images/icon6.png);
+    }
+  }
+
+  .item7 {
+    h4::before {
+      content: url(../images/icon7.png);
+    }
+  }
+}

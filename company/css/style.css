@@ -1,0 +1,142 @@
+/******************************************************************
+Site Name:
+Author:
+
+Stylesheet: Variables
+
+Here is where we declare all our variables like colors, fonts,
+base values, and defaults. We want to make sure this file ONLY
+contains variables that way our files don't get all messy.
+No one likes a mess.
+
+******************************************************************/
+/*********************
+COLORS
+Need help w/ choosing your colors? Try this site out:
+http://0to255.com/
+*********************/
+/*
+Here's a great tutorial on how to
+use color variables properly:
+http://sachagreif.com/sass-color-variables/
+*/
+/******************************************************************
+Site Name:
+Author:
+
+Stylesheet: Mixins Stylesheet
+
+This is where you can take advantage of Sass' great features: Mixins.
+I won't go in-depth on how they work exactly,
+there are a few articles below that will help do that. What I will
+tell you is that this will help speed up simple changes like
+changing a color or adding CSS3 techniques gradients.
+
+A WORD OF WARNING: It's very easy to overdo it here. Be careful and
+remember less is more.
+
+Helpful:
+http://sachagreif.com/useful-sass-mixins/
+http://thesassway.com/intermediate/leveraging-sass-mixins-for-cleaner-code
+http://web-design-weekly.com/blog/2013/05/12/handy-sass-mixins/
+
+******************************************************************/
+/*********************
+TRANSITION
+*********************/
+/*
+I totally rewrote this to be cleaner and easier to use.
+You'll need to be using Sass 3.2+ for these to work.
+Thanks to @anthonyshort for the inspiration on these.
+USAGE: @include transition(all 0.2s ease-in-out);
+*/
+/*********************
+CSS3 GRADIENTS
+Be careful with these since they can
+really slow down your CSS. Don't overdo it.
+*********************/
+/* @include css-gradient(#dfdfdf,#f8f8f8); */
+/*********************
+BOX SIZING
+*********************/
+/* @include box-sizing(border-box); */
+/* NOTE: value of "padding-box" is only supported in Gecko. So
+probably best not to use it. I mean, were you going to anyway? */
+.table .table-row {
+  display: -webkit-flexbox;
+  display: flex;
+  border-width: 1px 1px 0px 1px;
+  border-color: #209437;
+  border-style: solid;
+}
+
+.table .table-row:nth-last-of-type(1) {
+  border-width: 1px;
+}
+
+.table .table-row .table-cell {
+  display: flex;
+  flex-grow: 1;
+  padding: 0.5em 0.2em;
+}
+
+@media (min-width: 481px) {
+  .table .table-row .table-cell {
+    padding: 0.5em 1em;
+  }
+}
+
+.table .table-row .table-cell:nth-of-type(1) {
+  flex: none;
+  align-items: center;
+  background-color: #e8f0db;
+  border-right: 1px solid #209437;
+  width: 7em;
+}
+
+@media (min-width: 481px) {
+  .table .table-row .table-cell:nth-of-type(1) {
+    width: 150px;
+  }
+}
+
+#section01 .photo {
+  flex: none;
+  text-align: center;
+}
+
+@media (min-width: 481px) {
+  #section01 .photo {
+    margin-left: 45px;
+    width: 181px;
+  }
+}
+
+#section04 .gmap {
+  position: relative;
+  padding-top: 30px;
+  margin-bottom: 16px;
+  height: 280px;
+  overflow: hidden;
+}
+
+#section04 .gmap iframe,
+#section04 .gmap object,
+#section04 .gmap embed {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  max-height: 280px;
+}
+
+#section04 p span:nth-of-type(2) {
+  float: right;
+}
+
+#section05 p:nth-last-of-type(1) {
+  display: block;
+  margin-left: auto;
+  width: 10em;
+}
